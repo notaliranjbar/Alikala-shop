@@ -11,3 +11,6 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.starting-page-first{
+  background-image: linear-gradient(to bottom, #ff7fa0 1%, #433b3b 100%);
+}
