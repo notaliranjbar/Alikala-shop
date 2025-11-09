@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "id": "aliranjbar",
+      "username": "aliranjbar",
+      "phone": "09109100419",
+      "password": "A121842523r",
+      "ownedItems": [
+        {
+          "title": "White jordan",
+          "size": "S"
+        },
+        {
+          "title": "Black jordan short",
+          "size": "XL"
+        },
+        {
+          "title": "White jordan",
+          "size": "XL"
+        },
+        {
+          "title": "Black jordan short",
+          "size": "M"
+        }
+      ]
+    },
+    {
+      "id": "qzl",
+      "username": "qzl",
+      "phone": "969687",
+      "password": "A3543535y",
+      "ownedItems": [
+        {
+          "title": "White jordan",
+          "size": "S"
+        },
+        {
+          "title": "stylish jordan",
+          "size": "M"
+        }
+      ]
+    },
+    {
+      "id": "mmli",
+      "username": "mmli",
+      "phone": "09378877890",
+      "password": "Mm12345678",
+      "ownedItems": [
+        {
+          "title": "Manchester united short",
+          "size": "L"
+        },
+        {
+          "title": "Lebron 19",
+          "size": "L"
+        },
+        {
+          "title": "white green jordan",
+          "size": "M"
+        }
+      ]
+    }
+  ]
+}
