@@ -1,26 +1,24 @@
 
+import HeaderSearch from "./HeaderSearch";
 import "./StartingPage.css";
-
+import { useNavigate } from "react-router-dom";
 const StartingHeader = () => {
+  const navigate = useNavigate();
   return (
     <header className="header">
       <div className="header-left">
-        <img src="/assets/rabbit.png" alt="Logo" className="logo" />
-        <h1 className="title">Alikala</h1>
+        <img src="/assets/logo.png" alt="Logo" className="logo" />
+        <h1 className="title" style={{cursor : "pointer"}}>Alikala</h1>
       </div>
 
       <nav className="header-center">
-        <h2 className="nav-item">Men</h2>
-        <h2 className="nav-item">Women</h2>
-        <h2 className="nav-item">Kids</h2>
+        <h2 className="nav-item" onClick={() => navigate("/shoes")}>Shoes</h2>
+        <h2 className="nav-item" onClick={() => navigate("/shirts")}>Shirts</h2>
+        <h2 className="nav-item" onClick={() => navigate("/shorts")}>Shorts</h2>
       </nav>
 
       <div className="header-right">
-        <input
-          type="text"
-          placeholder="Search..."
-          className="search-bar"
-        />
+        <HeaderSearch/>
       </div>
     </header>
   );
