@@ -1,70 +1,105 @@
-# Getting Started with Create React App
+# 🛒 Alikala
+🎥 Demo Video
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+[![Watch the video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://youtu.be/VIDEO_ID)
 
-## Available Scripts
+## 🌍 English Version
 
-In the project directory, you can run:
+**Alikala** is a sample e-commerce platform built with **React** and a mock backend using **JSON Server**.  
+It simulates a complete online shop experience with product categories, cart, ordering system, and user authentication (sign up / log in).  
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 🚀 Features
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- 🛍 Browse products by categories  
+- 🛒 Add items to cart and manage orders  
+- 📝 Sign up and log in functionality  
+- 💳 Simulate order checkout process  
+- 🔄 Live updates with mock backend  
+- 🧭 Fully responsive and interactive UI  
+- 🧠 Mock backend powered by **JSON Server**
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 🧰 Technologies Used
 
-### `npm run build`
+- ⚛️ **React** — Frontend framework  
+- 🗃️ **JSON Server** — Sample backend and fake API  
+- 🎨 **CSS / Styled Components** — For design and responsiveness  
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### ⚙️ How to Run the Project Locally
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+#### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/<your-username>/Alikala.git
+cd Alikala
+2️⃣ Install dependencies and start project
+bash
+Code kopieren
+npm install
+npx json-server --watch db.json --port 5000
+npm start
+Then open your browser:
+👉 http://localhost:3000
 
-### `npm run eject`
+💡 About the Project
+This project is a personal learning project to simulate a full online shopping experience.
+It demonstrates frontend development, mock API handling, and UI design using React.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+🧑‍💻 Author
+Ali Ranjbar
+📍 Frontend Developer | React Enthusiast
+🔗 GitHub
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+🇮🇷 نسخه فارسی
+آلیکالا (Alikala) یک وب‌سایت نمونه فروشگاه آنلاین است که با React ساخته شده و از JSON Server برای شبیه‌سازی پایگاه داده استفاده می‌کند.
+این پروژه تجربه‌ی کامل یک فروشگاه آنلاین را شبیه‌سازی می‌کند، شامل دسته‌بندی محصولات، سبد خرید، سفارش، ثبت نام و ورود کاربران.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+🚀 امکانات پروژه
+🛍 مشاهده محصولات بر اساس دسته‌بندی
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+🛒 افزودن به سبد خرید و مدیریت سفارشات
 
-## Learn More
+📝 ثبت نام و ورود کاربران
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+💳 شبیه‌سازی فرآیند خرید و سفارش
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+🔄 بروزرسانی زنده با سرور آزمایشی
 
-### Code Splitting
+🧭 رابط کاربری واکنش‌گرا و تعاملی
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+🧠 استفاده از JSON Server به عنوان سرور آزمایشی
 
-### Analyzing the Bundle Size
+🧰 تکنولوژی‌های استفاده‌شده
+⚛️ React — فریم‌ورک سمت کاربر
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+🗃️ JSON Server — پایگاه داده و API آزمایشی
 
-### Making a Progressive Web App
+🎨 CSS / Styled Components — برای طراحی رابط کاربری
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+⚙️ نحوه اجرای پروژه در سیستم شخصی
+۱️⃣ دریافت پروژه از گیت‌هاب
+bash
+Code kopieren
+git clone https://github.com/<your-username>/Alikala.git
+cd Alikala
+۲️⃣ نصب وابستگی‌ها و اجرای پروژه
+bash
+Code kopieren
+npm install
+npx json-server --watch db.json --port 5000
+npm start
+سپس مرورگر خود را باز کنید و وارد شوید:
+👉 http://localhost:3000
 
-### Advanced Configuration
+💡 درباره پروژه
+این پروژه به عنوان یک پروژه‌ی شخصی آموزشی ایجاد شده تا تجربه‌ی یک فروشگاه آنلاین کامل را شبیه‌سازی کند.
+هدف آن تمرین توسعه Frontend، مدیریت API شبیه‌سازی‌شده، و طراحی رابط کاربری با React است.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+🧑‍💻 سازنده
+علی رنجبر
+📍 توسعه‌دهنده Frontend | علاقه‌مند به React
+🔗 GitHub
