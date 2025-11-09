@@ -1,0 +1,142 @@
+.items-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 40px;
+  text-align: center;
+  background: #f9f9f9;
+}
+.items-grid {
+  margin-top: 80px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  justify-items: center;
+  margin-left: 10%;
+  margin-right: 10%;
+}
+.footer.signup-footer {
+  margin-top: auto;
+}
+.item-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  transition: box-shadow 0.3s ease;
+}
+
+.item-card:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+.item-image {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-bottom: 2px solid #eee;
+  transition: transform 0.3s ease;
+}
+
+.item-card:hover .item-image {
+  transform: scale(1.05);
+}
+.item-name {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 15px 0 8px;
+  color: #333;
+  text-shadow: 1px 1px 3px rgba(150, 150, 150, 0.3);
+}
+
+.item-price {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  color: #666;
+}
+.footer-right a {
+  color: #666666;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-size: 1.2rem;
+  margin-right: 4rem;
+}
+.checkout-section {
+  margin: 20px auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 500px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.total-price {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.pay-button {
+  background: #007bff;
+  color: white;
+  font-size: 24px;
+  padding: 20px 60px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.pay-button:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+.item-card {
+  position: relative;
+  cursor: pointer;
+}
+
+.remove-item {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #888;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.2s ease; 
+}
+
+.remove-item:hover {
+  color: #e63946;
+  transform: scale(1.2); 
+}
+
+
+.remove-item:hover {
+  color: #ff0000;
+}
+.popup-message {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+  padding: 15px 25px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  z-index: 999;
+  opacity: 0.95;
+  animation: slideUp 0.5s ease forwards;
+  background-color: #4CAF50;
+}
+@keyframes slideUp {
+  from { transform: translateX(-50%) translateY(20px); opacity: 0; }
+  to { transform: translateX(-50%) translateY(0); opacity: 0.95; }
+}
