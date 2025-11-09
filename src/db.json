@@ -1,0 +1,108 @@
+{
+  "shoes": [
+    {
+      "title": "Nike SB",
+      "price": 200,
+      "imageUrl": "/assets/nikesb.png"
+    },
+    {
+      "title": "White jordan",
+      "price": 180,
+      "imageUrl": "/assets/whitejordan.png"
+    },
+    {
+      "title": "stylish jordan",
+      "price": 220,
+      "imageUrl": "/assets/stylishjordan.png"
+    },
+    {
+      "title": "Lebron 19",
+      "price": 220,
+      "imageUrl": "/assets/lebronnineteen.png"
+    },
+    {
+      "title": "Lebron 9",
+      "price": 220,
+      "imageUrl": "/assets/Lebronnine.png"
+    },
+    {
+      "title": "jordan 19",
+      "price": 150,
+      "imageUrl": "/assets/basketball.png"
+    },
+    {
+      "title": "white green jordan",
+      "price": 130,
+      "imageUrl": "/assets/whitegreenjordan.png"
+    }
+  ],
+  "shirts": [
+    {
+      "title": "Black hoodie",
+      "price": 35,
+      "imageUrl": "/assets/blackhoodie.png"
+    },
+    {
+      "title": "White men shirt",
+      "price": 30,
+      "imageUrl": "/assets/whitemenshirt.png"
+    },
+    {
+      "title": "Black Jacket",
+      "price": 28,
+      "imageUrl": "/assets/blackjacket.png"
+    },
+    {
+      "title": "Long sleeve white shirt",
+      "price": 32,
+      "imageUrl": "/assets/longsleevewhiteshirt.png"
+    },
+    {
+      "title": "Black sweet shirt",
+      "price": 25,
+      "imageUrl": "/assets/blacksweetshirt.png"
+    },
+    {
+      "title": "White women shirt",
+      "price": 35,
+      "imageUrl": "/assets/whitewomenshirt.png"
+    },
+    {
+      "title": "Grey and black jacket",
+      "price": 35,
+      "imageUrl": "/assets/greyandblackjacket.png"
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Manchester united short",
+      "price": 40,
+      "imageUrl": "/assets/manchestershort.png"
+    },
+    {
+      "title": "Red short",
+      "price": 38,
+      "imageUrl": "/assets/redshort.png"
+    },
+    {
+      "title": "Black jordan short",
+      "price": 35,
+      "imageUrl": "/assets/blackshortwithwhitelines.png"
+    },
+    {
+      "title": "Athletic simple short",
+      "price": 32,
+      "imageUrl": "/assets/athleticsimpleblackshort.png"
+    },
+    {
+      "title": "grey short",
+      "price": 32,
+      "imageUrl": "/assets/greyshort.png"
+    },
+    {
+      "title": "blue short",
+      "price": 32,
+      "imageUrl": "/assets/blueshort.png"
+    }
+  ]
+}
