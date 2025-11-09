@@ -38,7 +38,6 @@ git clone https://github.com/<your-username>/Alikala.git
 cd Alikala
 2️⃣ Install dependencies and start project
 bash
-Code kopieren
 npm install
 npx json-server --watch db.json --port 5000
 npm start
@@ -87,8 +86,6 @@ Code kopieren
 git clone https://github.com/<your-username>/Alikala.git
 cd Alikala
 ۲️⃣ نصب وابستگی‌ها و اجرای پروژه
-bash
-Code kopieren
 npm install
 npx json-server --watch db.json --port 5000
 npm start
